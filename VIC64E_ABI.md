@@ -49,4 +49,4 @@ The 448 slots are a capacity limit, not a guarantee of 448 visible objects on on
 
 ## Development workflow
 
-See `../source/ember_vault/README.md` for the actual demo builder. The ca65 include and excerpt are illustrative, not a standalone tested ca65 project. Always poll the busy flag and check sticky errors in new code. The optimized demo uses a separately qualified access schedule; do not assume arbitrary back-to-back writes are safe.
+See `source/ember_vault/README.md` for the actual demo builder. The ca65 include and excerpt are illustrative, not a standalone tested ca65 project. Always poll the busy flag and check sticky errors in new code. The optimized demo uses a separately qualified access schedule; do not assume arbitrary back-to-back writes are safe.

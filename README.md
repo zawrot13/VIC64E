@@ -1,30 +1,27 @@
-# VIC64E — Virtual Developer Preview
+# VIC64E — Virtual Developer Preview v1.0
 
-An experimental FPGA graphics extension for the Commodore 64, developed for the VIC-II Kawari Large architecture. This project includes a modified VICE x64sc emulator, a developer SDK and the interactive **Ember Vault** showcase.
-
-## Graphics capabilities
+An experimental graphics extension for the Commodore 64, designed for the VIC-II Kawari Large architecture. This **source preview** contains the recovered VICE 3.10 source, VIC64E renderer source snapshots, an SDK and the interactive Ember Vault demo. It is an independent project; it is not an official VICE or Kawari release.
 
 | Feature | Specification |
 | --- | --- |
 | Resolution | 320 × 200 pixels |
-| Global palette | 64 entries selected from 4,096 RGB444 colors |
+| Palette | 64 entries selected from 4,096 RGB444 colors |
 | Tile graphics | 8 local colors per tile |
 | Sprite slots | 64 |
 | Projectile slots | 128 |
 | Particle slots | 256 |
-| Background | Hardware scrolling with wraparound |
-| Video standards | PAL, NTSC 6567R8 and NTSC 6567R56A |
+| Video standards | PAL, NTSC R8, NTSC R56A |
 
-Object slots represent capacity, not a guarantee of unlimited objects per scanline. A dense test with 32 sprites, 16 projectiles and 16 particles on one line has passed.
+Object slots are capacity, not unlimited per-line visibility. A dense test of 32 sprites, 16 projectiles and 16 particles on one line passed.
 
-## Download and get started
+## Download
 
-The public binary release is being prepared. Once released, download the named Windows x64 Developer Kit ZIP from **Releases**, rather than GitHub's automatically generated source archive. See [Quick Start](QUICK_START.md) for the launchers and controls and [SDK reference](VIC64E_ABI.md) for programming details.
+Download the named **VIC64E_v1.0_Source_Preview.zip** release asset. This is a source-first preview for developers, not a precompiled Windows emulator. See [Build instructions](BUILD.md), [Quick Start](QUICK_START.md), and [SDK reference](VIC64E_ABI.md). The precompiled portable release is pending final source and dependency review.
 
-## Validation and project status
+## Validation
 
-Nine bounded full-RTL comparison scenarios produced 2,304,000 logical pixels with zero mismatches against the modified emulator. Interactive performance tests passed for PAL and both NTSC profiles. Portable PAL operation has also been tested on a relocated Windows installation. Physical validation on Kawari Large, full CDC/PLL qualification, and clean-machine portability testing are not complete. Experimental FPGA bitstreams are not supplied as flash-ready firmware.
+The accepted private runtime matched complete RTL in nine bounded scenarios (2,304,000 logical pixels, zero mismatches). Interactive PAL and both NTSC profiles were tested, including relocated Windows sessions on the development computer. These historical results do not qualify a fresh build. Physical board validation and clean-machine testing are pending. No firmware or FPGA bitstream is included.
 
-## Licensing and attribution
+## Licensing
 
-VICE is an existing emulator project; see [VICE](https://vice-emu.sourceforge.io/). The modified VICE distribution must retain its applicable GPL notices and corresponding source. Separate licenses apply to third-party runtime libraries, ROMs and other components. Public binary distribution remains pending final source and licensing review. This is an independent development project, not an official release or endorsement by VICE or Kawari.
+VICE is GPL-2.0-or-later; its notices and license are preserved. See [Licensing notes](LICENSES.md). Original VIC64E standalone components retain their existing rights and notices; no blanket license is asserted for all project assets. This source preview excludes Commodore ROMs, bundled Windows dependency binaries, and the original frozen VICE executable. No endorsement by VICE or Kawari is implied.
